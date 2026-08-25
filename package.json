@@ -1,0 +1,29 @@
+{
+  "name": "qxdesktop",
+  "version": "5.0.3",
+  "description": "Desktop interface using qooxdoo framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/i5ys0p/qxDesktop.git"
+  },
+  "keywords": [
+    "qx",
+    "qooxdoo",
+    "desktop",
+    "project",
+    "portal",
+    "erp",
+    "social",
+    "media"
+  ],
+  "author": "Matt Cavins",
+  "license": "GPL-3.0",
+  "bugs": {
+    "url": "https://github.com/i5ys0p/qxDesktop/issues"
+  },
+  "homepage": "https://github.com/i5ys0p/qxDesktop#readme"
+}
